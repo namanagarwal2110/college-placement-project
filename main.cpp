@@ -10,11 +10,11 @@ struct Student {
     float package;
 };
 
-// Array to store student records
+
 Student s[100];
 int n = 0;
 
-// Insert student details
+
 void addStudent() {
     cout << "\nEnter Roll Number: ";
     cin >> s[n].roll;
@@ -35,7 +35,7 @@ void addStudent() {
     cout << "\nStudent Added Successfully!\n";
 }
 
-// Display all students
+
 void displayStudents() {
     if (n == 0) {
         cout << "\nNo student records found!\n";
@@ -53,7 +53,7 @@ void displayStudents() {
     }
 }
 
-// Sorting using Bubble Sort
+
 void sortStudents() {
     for (int i = 0; i < n - 1; i++) {
         for (int j = 0; j < n - i - 1; j++) {
@@ -69,7 +69,7 @@ void sortStudents() {
     displayStudents();
 }
 
-// Searching using Linear Search
+
 void searchStudent() {
     int roll;
     cout << "\nEnter Roll Number to Search: ";
@@ -96,7 +96,7 @@ struct Node {
     Node* right;
 };
 
-// Create BST node
+
 Node* createNode(Student st) {
     Node* newNode = new Node;
     newNode->data = st;
@@ -105,7 +105,7 @@ Node* createNode(Student st) {
     return newNode;
 }
 
-// Insert into BST using Roll Number
+
 Node* insertBST(Node* root, Student st) {
     if (root == NULL)
         return createNode(st);
@@ -118,7 +118,7 @@ Node* insertBST(Node* root, Student st) {
     return root;
 }
 
-// Search in BST
+
 Node* searchBST(Node* root, int roll) {
     if (root == NULL || root->data.roll == roll)
         return root;
@@ -129,7 +129,7 @@ Node* searchBST(Node* root, int roll) {
     return searchBST(root->right, roll);
 }
 
-// Display BST using Inorder Traversal
+
 void inorder(Node* root) {
     if (root == NULL)
         return;
@@ -143,7 +143,7 @@ void inorder(Node* root) {
     inorder(root->right);
 }
 
-// Main Function
+
 int main() {
     Node* root = NULL;
     int choice, roll;
