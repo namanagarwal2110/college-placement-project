@@ -24,5 +24,8 @@ Technology Used
 3. contributing
 4. license
 ## installation 
-instruction on how to setup the project 
+instruction on how to setup the project
+
+
+##PROJECT MADE BY :
 ### NAME :: NAMAN AGARWAL
