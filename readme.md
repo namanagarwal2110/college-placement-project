@@ -28,4 +28,4 @@ instruction on how to setup the project
 
 
 ##PROJECT MADE BY :
-### NAME :: NAMAN AGARWAL
+1. NAME :: NAMAN AGARWAL
