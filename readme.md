@@ -27,5 +27,6 @@ Technology Used
 instruction on how to setup the project
 
 
-##PROJECT MADE BY :
-1. NAME :: NAMAN AGARWAL
+
+####PROJECT MADE BY ::
+NAMAN AGARWAL
